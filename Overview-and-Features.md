@@ -1,3 +1,8 @@
+https://www.kontentdesign.com
+
+https://atomic.kontentdesign.com
+
+
 The template should be as flexible as possible for both novice Joomla users who just want a basic website as well as developers who want more flexibility with common open source libraries. The template is open source and available on GitHub. It’s fully responsive and includes a separate menu formatted for mobile devices. Generally, the amount of custom styles and customization should be kept to a minimum, including leveraging existing Bootstrap features for layout and responsiveness. The only CSS and JavaScript included are just to fix or override Joomla styles that may not work or appear correctly with Bootstrap. There are no fonts included with the template.
 
 The template should be user-installable via the extension installer in Joomla. Performance of the template is a top priority so decisions should be made with this in mind.
