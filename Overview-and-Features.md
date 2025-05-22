@@ -77,28 +77,40 @@ There is a working version of the template that supports Joomla 4.x. It hasn’t
 * Load custom JavaScript: Load the custom custom.js file in the Atomic template folder at the bottom of the head. Add your customizations to this file.
 
 ## Fonts
-* Header font (H1-H6): Choose a font library for header fonts. If you choose Google Fonts, you must enter the font snippet and name below.
+* Header font (H1-H6): Choose a font library for Google for header fonts. If you choose Custom, you must enter the font snippet and name.
 * Header font family name: Enter the font family name for the library you've chosen. If using the default (Bootstrap), leave it blank.
-* Body font: Choose a font library for the body font. If you choose Google Fonts, you must enter the font snippet and name below.
+* Body font: Choose a font library for the body font. If you choose Custom, you must enter the font snippet and name.
 * Body font family name: Enter the font family name for the library you've chosen (e.g. Work Sans). If using the default (Bootstrap), leave it blank.
 
 ## Icons
 * Load FontAwesome icons: You can load the Joomla default version of FontAwesome, a custom version, or none.
 * Load Bootstrap Icons: Load the Bootstrap icon library from the CDN.
-* Load template favicons: Either load the Atomic favicons or use the default Joomla favicon.
+* Load template favicons: Either load the Atomic favicons or use the default Joomla favicon. Customize these in the template media folder.
 
 ## Layout
+* Header logo: Select and image to display in the top left corner of the header.
 * Title of the website: Add a title to be displayed in the header of your website.
 * Site description: Add a subheader or description to be displayed under the title.
-
-## Features
-* Header logo: Select an image to be used for the header logo.
+* Make header sticky: Enable to keep the header fixed at the top when scrolling.
+* Header background color: Add a custom background color for the header.
+* Bootstrap columns: If using a three-column layout, choose the size/ratio of the three columns.
 * Show copyright footer: Show or hide the copyright in the footer.
 * Footer copyright notice: Add a custom copyright notice to the page footer. If left blank, the site name will be used.
+* Sidebar menu: Enable a sidebar menu on the left side. Use the 'sidebar-menu' position to add items.
+
+## Features
+* Google Analytics code: Enter the code provided by Google Analytics to activate GA for your site.
 * Use Scroll Reveal: Use ScrollReveal to animate in images and other elements. Add your ScrollReveal().reveal calls before the closing body tags. More info at scrollrevealjs.org
 * Use Instant.page: Use Instant.page to speed up your site. More info at instant.page
-* Make header sticky: Enable to keep the header fixed at the top when scrolling.
-* Google Analytics code: Enter the code provided by Google Analytics to activate GA for your site.
+* Group Data Attribute: Enable a 'data-user' attribute on the body with the group name of the logged in user. Allows for custom styling or other features.
+
+### Metadata
+* Add site titles: Add OpenGraph and Twitter/X page descriptions based on Joomla's page description.
+* Add site descriptions: Add OpenGraph and Twitter/X page descriptions based on Joomla's page description.
+* Add site URLs: Add OpenGraph and Twitter/X URLs based on Joomla's page titles.
+* Preview image (Google/Schema): Specify a thumbnail image (1080px x 1080px recommended) to display in metadata and when your site is shared on social media.
+* Preview image (Facebook/OpenGraph/LI): Specify a thumbnail image (1200px x 630px recommended) to display in metadata and when your site is shared on social media.
+* Preview image (Twitter/X): Specify a thumbnail image (1200px x 675px recommended) to display in metadata and when your site is shared on social media.
 
 ### Custom Code
 * After opening `<head>` tag: Add code here to appear after the opening <head> tag.
