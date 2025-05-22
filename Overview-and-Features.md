@@ -57,25 +57,24 @@ There are a few module chrome options:
 There is a working version of the template that supports Joomla 4.x. It hasn’t been tested with Joomla 5.x yet, but the final template should be compatible with both versions of Joomla. There are currently 8 tabs to configure the template settings.
 
 ### Joomla Settings
-* Title of the website: Add a title to be displayed in the header of your website.
-* Site description: Add a subheader or description to be displayed under the title.
+
 * Remove Joomla generator meta tag: Remove the generator meta tag Joomla adds to every page.
 * Use Cassiopeia positions: Use the module positions from Cassiopeia (in Joomla 4 and 5) instead of the module positions defined in the Atomic template.
-
+* Hide edit buttons: Hide the edit buttons on the frontend of the website.
 
 ## CSS
-* Load Bootstrap: Load Bootstrap 5.3.x from CDN. Includes core CSS/JS files. Select Popper option to include it as well.
-* Custom Bootstrap Snippet: Load a custom version of Bootstrap from a snippet or from the CDN. Paste in the code here. This will override your selection for Bootstrap source.
+* Load Bootstrap: Load Bootstrap from different sources or the Joomla default version. Also select a Bootswatch theme if preferred.
 * Load Bootstrap 5 fixes: This CSS file fixes incompatibilities between Bootstrap 5 structures and Joomla outputs. Don't disable this unless you know what you're doing.
 * Fluid or Fixed Width: Choose a fixed width or a fluid width for Bootstrap depending on browser width.
-* Load custom CSS file : Load the custom template.css file in the Atomic template folder. Add your customizations to this file.
+* Load custom CSS file : Load the custom.css file in the Atomic template folder. Add your customizations to this file.
 * Add Menu Alias to Body: To enable page-specific styling, automatically add the current menu item alias to the body as a class, ID, or both.
-* Enable Style Switcher: Show the Bootstrap 5 style switcher for light/dark modes.
-* Bootstrap Theme: Use a value to set themes based on Bootstrap. Use 'dark' for night mode. (https://getbootstrap.com/docs/5.3/customize/color-modes/#adding-theme-colors)
+* Enable Theme Switcher: Show the Bootstrap 5 style switcher for light/dark modes.
+* Default Bootstrap Theme: Use a value to set themes based on Bootstrap. Use 'dark' for night mode. (https://getbootstrap.com/docs/5.3/customize/color-modes/#adding-theme-colors)
+* Custom Theme Attribute: Add a value here to set a custom attribute for 'data-theme' on the html element. Useful for theming other than Bootstrap.
 
 ## JavaScript
 * Load jQuery source: Choose a version other than the default loaded by Joomla. If you load Bootstrap, you should choose the version that supports the version you have enabled. Be very careful with this option.
-* Load custom JavaScript: Load the custom template.js file in the Atomic template folder at the bottom of the head. Add your customizations to this file.
+* Load custom JavaScript: Load the custom custom.js file in the Atomic template folder at the bottom of the head. Add your customizations to this file.
 
 ## Fonts
 * Header font (H1-H6): Choose a font library for header fonts. If you choose Google Fonts, you must enter the font snippet and name below.
@@ -87,6 +86,10 @@ There is a working version of the template that supports Joomla 4.x. It hasn’t
 * Load FontAwesome icons: You can load the Joomla default version of FontAwesome, a custom version, or none.
 * Load Bootstrap Icons: Load the Bootstrap icon library from the CDN.
 * Load template favicons: Either load the Atomic favicons or use the default Joomla favicon.
+
+## Layout
+* Title of the website: Add a title to be displayed in the header of your website.
+* Site description: Add a subheader or description to be displayed under the title.
 
 ## Features
 * Header logo: Select an image to be used for the header logo.
