@@ -180,5 +180,4 @@ The package includes a sample data plugin (`plg_sampledata_atomic`) that pre-pop
 
 
 ## Module Positions
-![module-positions](https://github.com/user-attachments/assets/9d8a08c6-3ca8-428a-ab0a-93b2ec899d98)
-
+<img width="963" height="742" alt="module-positions" src="https://github.com/user-attachments/assets/d1e7c905-26ea-49cb-81fb-c236991a0787" />
