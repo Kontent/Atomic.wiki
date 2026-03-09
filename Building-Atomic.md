@@ -1,4 +1,3 @@
-# Building Atomic
 
 The build script packages the Atomic template and sample data plugin into installable Joomla ZIP files.
 
