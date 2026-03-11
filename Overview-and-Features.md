@@ -2,182 +2,255 @@ https://www.kontentdesign.com
 
 https://atomic.kontentdesign.com
 
-Atomic is a flexible, open-source template for Joomla 4, 5, and 6. It serves both novice Joomla users who need a straightforward website and developers who want a clean starting point for custom builds. The design philosophy is minimal custom styling, relying on Bootstrap 5 for layout and responsiveness. Performance is a top priority. The template installs through Joomla's standard extension installer as a package that includes the template and an optional sample data plugin.
+Atomic is a flexible, open-source template for Joomla 4, 5, and 6. It provides a minimal, Bootstrap 5-based starting point with extensive configuration options — no code editing required for most customizations.
 
-## Template and Module Positions
+- **Demo:** [atomic.kontentdesign.com](https://atomic.kontentdesign.com)
+- **Repository:** [github.com/Kontent/Atomic](https://github.com/Kontent/Atomic)
+- **License:** GNU General Public License v2+
 
-Atomic defines the following module positions:
+## Module Positions
 
-| Position | Description |
-|----------|-------------|
-| `mobilemenu` | Mobile device menu (offcanvas slide-in panel, supports multiple modules) |
-| `alert` | Top-of-page alert bar |
-| `header` | Left/primary header area (logo, title, search) |
-| `header-center` | Center header column (3-column layouts) |
-| `header-right` | Right header area (menus, icons, theme switcher) |
-| `topmenu` | Horizontal navigation menu below the header |
-| `hero` | Full-width hero area below the header |
+Atomic provides 24 native positions plus 9 Cassiopeia-compatible positions for easy migration. Positions automatically collapse when no modules are assigned.
+
+### Atomic Positions
+
+| Position | Location |
+|---|---|
+| `alert` | System message area (top of page) |
+| `header` | Header left/single column |
+| `header-center` | Header center (2- and 3-column layouts) |
+| `header-right` | Header right (2- and 3-column layouts) |
+| `mobilemenu` | Off-canvas mobile menu panel |
+| `topmenu` | Horizontal navigation bar above content |
+| `menu` | Primary navigation |
+| `hero` | Full-width hero area below navigation |
+| `breadcrumbs` | Breadcrumb trail |
+| `abovebody` | Full-width area above the main content row |
+| `main-top` | Inside main column, above component output |
 | `leftbody` | Left sidebar column |
-| `breadcrumbs` | Breadcrumb navigation |
-| `main-top` | Above main content area |
-| `abovebody` | Horizontal row above the component |
-| `belowbody` | Horizontal row below the component |
-| `main-bottom` | Below main content area |
 | `rightbody` | Right sidebar column |
-| `footer` | Footer left column |
-| `footer-center` | Footer center column |
-| `footer-right` | Footer right column |
-| `sidebar-menu` | Optional Bootstrap offcanvas sidebar menu |
-| `error-403` | Custom 403 error page content |
-| `error-404` | Custom 404 error page content |
-| `debug` | Joomla debug position |
+| `main-bottom` | Inside main column, below component output |
+| `belowbody` | Full-width area below the main content row |
+| `footer` | Footer left/single column |
+| `footer-center` | Footer center (3-column layout) |
+| `footer-right` | Footer right (2- and 3-column layouts) |
+| `error-403` | Custom content on 403 error page |
+| `error-404` | Custom content on 404 error page |
+| `debug` | Debug output area |
 
-The layout automatically adjusts when positions have no content assigned. Columns collapse and rows disappear to keep the page clean.
+### Cassiopeia-Compatible Positions
 
-### Cassiopeia Compatibility
+These map to standard Cassiopeia positions so modules can be migrated without reassignment:
 
-Enabling the Cassiopeia positions setting maps the standard Cassiopeia positions to their Atomic equivalents: `topbar`, `below-top`, `banner`, `top-a`, `top-b`, `sidebar-left`, `sidebar-right`, `bottom-a`, `bottom-b`, and `menu`. This allows a seamless switch from Cassiopeia without reassigning modules.
+| Cassiopeia Position | Atomic Equivalent |
+|---|---|
+| `topbar` | Rendered above header |
+| `banner` | Rendered above header |
+| `below-top` | Rendered below header |
+| `top-a` | Maps to `abovebody` area |
+| `top-b` | Maps to `abovebody` area |
+| `sidebar-left` | Maps to `leftbody` |
+| `sidebar-right` | Maps to `rightbody` |
+| `bottom-a` | Maps to `belowbody` area |
+| `bottom-b` | Maps to `belowbody` area |
 
-## Module Chrome Options
+Cassiopeia positions must be enabled via the **Use Cassiopeia Positions** setting in the Joomla Settings tab.
 
-Atomic provides custom module chrome styles:
+## Module Chrome Styles
 
-| Chrome | Description |
-|--------|-------------|
-| `default` | Standard card-style wrapper with header and body |
-| `card` | Bootstrap card component |
-| `column` | Minimal wrapper for column layouts |
-| `row` | Minimal wrapper for row layouts |
-| `none` | Raw module content with no wrapper |
-| `mobilemenu` | Offcanvas panel for mobile menu display |
-| `mobilemenupanel` | Offcanvas panel (alias for mobilemenu) |
+Six module chrome styles are available:
 
-## Configurable Settings
+| Style | Description |
+|---|---|
+| `default` | Wraps module in a card-like container with optional title |
+| `card` | Bootstrap card component with card-header and card-body |
+| `column` | Wraps module in a responsive column (`col-md`) |
+| `row` | Wraps module in a Bootstrap row |
+| `none` | Raw module output with no wrapper |
+| `mobilemenupanel` | Off-canvas panel wrapper for mobile menu modules |
 
-All settings are organized into tabbed groups in the Joomla template manager.
+## Configuration Settings
+
+All settings are accessible from **System > Site Templates > Atomic** in the Joomla admin. Settings are organized into tabs:
 
 ### Joomla Settings
 
-- **Remove generator meta tag** — Strip the Joomla version meta tag from the page source
-- **Cassiopeia positions** — Enable Cassiopeia-compatible module positions
-- **Hide frontend edit buttons** — Remove edit icons for logged-in users
-- **Beta update channel** — Opt in to pre-release updates
+| Setting | Description |
+|---|---|
+| Kill Generator Tag | Remove the Joomla generator meta tag from page source |
+| Use Cassiopeia Positions | Enable the 9 Cassiopeia-compatible module positions |
+| Hide Edit Buttons | Hide frontend editing buttons (pencil icons) for logged-in editors |
+| Receive Beta Updates | Switch the update channel from stable to beta |
 
-### CSS
+### CSS Settings
 
-- **Bootstrap source** — Choose the Bootstrap build: Joomla's built-in version, CDN, custom URL, or a Bootswatch theme (Cerulean, Cosmo, Cyborg, Darkly, Flatly, Journal, Litera, Lumen, Lux, Materia, Minty, Morph, Pulse, Quartz, Sandstone, Simplex, Sketchy, Slate, Solar, Spacelab, Superhero, Vapor, Yeti, Zephyr)
-- **Load Atomic CSS** — Core layout and Bootstrap/Joomla compatibility fixes
-- **Load Atomic Styles** — Optional decorative styles (glassmorphism, gradients, typography)
-- **Load RTL CSS** — Right-to-left language support
-- **Fluid layout** — Full-width container vs. fixed-width Bootstrap container
-- **Custom CSS file** — Load `templates/atomic/css/template.css` for user overrides
-- **Body menu alias** — Append or replace the body tag class/ID with the current menu alias for page-specific CSS targeting
-- **Theme switcher** — Enable a light/dark/auto theme toggle in the header
-- **Bootstrap theme** — Default Bootstrap color theme (light, dark, or custom `data-bs-theme` value)
-- **Custom data-theme attribute** — Set a custom `data-theme` attribute on the HTML element
+#### CSS
 
-### JavaScript
+| Setting | Description |
+|---|---|
+| Bootstrap Source | Choose how Bootstrap CSS/JS is loaded: None, Joomla 4, CDN, Joomla 5, Joomla 6, Custom, or a Bootswatch theme |
+| Custom Bootstrap Snippet | Paste custom Bootstrap CDN tags (shown when Source = Custom) |
+| Atomic CSS | Load `atomic.css` — core layout styles and Joomla/Bootstrap fixes |
+| Atomic Styles | Load `atomicstyles.css` — optional decorative styles (glassmorphism, color schemes) |
+| Custom CSS File | Load `template.css` from the template's CSS folder for user customizations |
 
-- **jQuery** — Load an alternative jQuery version (Joomla default, CDN, or custom)
-- **Load Atomic JS** — Load `media/templates/site/atomic/js/atomic.js`
-- **Custom JS file** — Load `templates/atomic/js/template.js` for user scripts
+#### Themes
 
-### Fonts
+| Setting | Description |
+|---|---|
+| Body Menu Alias | Add or replace body CSS class/ID based on active menu alias (7 options) |
+| Bootstrap Themes | Enable the theme switcher dropdown in the header |
+| Bootstrap Theme | Set the default `data-bs-theme` attribute: None, Light (Bootstrap 5.3.8), Dark (Bootstrap 5.3.8), Auto (system preference), or Custom |
+| Custom Theme Value | Custom value for `data-bs-theme` when set to Custom |
+| Custom Theme Attribute | Additional custom data attribute on the `<html>` tag |
+| Group Data Attribute | Add user group name as a `data-group` attribute on `<body>` |
 
-- **Header font** — Choose from: None, Google Fonts link, or custom CSS font-face
-- **Header font family** — The CSS `font-family` value for headings
-- **Body font** — Same options as header font
-- **Body font family** — The CSS `font-family` value for body text
+### JavaScript Settings
 
-### Icons
+| Setting | Description |
+|---|---|
+| jQuery Source | Default (Joomla's), jQuery 3, jQuery Slim 3, Custom, or None |
+| Custom jQuery Snippet | Paste custom jQuery CDN tags (shown when Source = Custom) |
+| Atomic JS | Load `atomic.js` — template JavaScript |
+| Custom Template JS | Load `template.js` from the template's JS folder for user scripts |
 
-- **Font Awesome** — Version-aware options: Joomla's built-in version, Font Awesome 7 CSS/JS CDN, or custom
-- **Bootstrap Icons** — Load Bootstrap Icons from CDN
-- **Favicons** — Load the default favicon set from the template media folder
+### Fonts & Icons
 
-### Layout
+#### Fonts
 
-- **Header columns** — One, two, or three-column header with configurable grid ratios
-- **Logo** — Header logo image
-- **Site title** — Text title displayed in the header
-- **Site description** — Subtitle/tagline below the site title
-- **Sticky header** — Fix the header to the top of the viewport on scroll
-- **Header background color** — RGBA color picker for the header background
-- **Body columns** — Three-column grid ratio for left sidebar, content, and right sidebar
-- **Footer columns** — One, two, or three-column footer layout
-- **Copyright** — Footer copyright notice (automatic year, custom text, or hidden)
-- **Sidebar menu** — Enable the Bootstrap offcanvas sidebar menu using the `sidebar-menu` position
+| Setting | Description |
+|---|---|
+| Header Font | Font for h1-h6 elements: Bootstrap default, Google Font (custom or preset), or None |
+| Body Font | Font for body text: Bootstrap default, Google Font (custom or preset), or None |
+
+Preset Google Fonts include: Inter, Lato, Montserrat, Open Sans, Roboto, Fraunces, Libre Baskerville, Merriweather, Noto Serif, and Unna.
+
+When a font is set to "None", no CSS variable is output — the browser's default font stack applies.
+
+#### Icons
+
+| Setting | Description |
+|---|---|
+| Font Awesome | None, Joomla 4 (FA 5.15.4), Joomla 5/6 (FA 6.7.2), FA 7 CSS CDN, FA 7 JS CDN, Custom CSS, or Custom JS |
+| Custom Font Awesome URL | Paste custom FA CDN tags (shown for Custom options) |
+| Bootstrap Icons | Load Bootstrap Icons v1.13.1 from CDN |
+| Favicons | Load the template favicon set from the `favicons/` folder |
+
+### Layout Settings
+
+#### Page
+
+| Setting | Description |
+|---|---|
+| Container Width | Fixed (`container`) or Fluid (`container-fluid`) |
+
+#### Header
+
+| Setting | Description |
+|---|---|
+| Header Columns | 1 column (12), 2 columns (6-6), or 3 columns (4-4-4) |
+| Logo | Select a logo image from the Media Manager |
+| Site Title | Text displayed in the header (shown when no logo is set, or alongside logo) |
+| Site Description | Subtitle text below the site title |
+| Sticky Header | Make the header stick to the top of the viewport on scroll |
+| Header Background Color | RGBA color picker for the header background |
+
+The theme switcher icon appears in the header regardless of column layout when Bootstrap Themes is enabled.
+
+#### Body
+
+| Setting | Description |
+|---|---|
+| Body Columns | Controls the main content area layout |
+
+Body column options:
+
+- **12** — Single column, full width (sidebars hidden)
+- **2-10, 4-8** — Left sidebar + content (right sidebar hidden)
+- **8-4, 10-2** — Content + right sidebar (left sidebar hidden)
+- **2-6-4, 2-7-3, 2-8-2, 3-6-3, 4-4-4** — Left sidebar + content + right sidebar
+
+Sidebars collapse on screens below the `lg` breakpoint (992px).
+
+#### Footer
+
+| Setting | Description |
+|---|---|
+| Footer Columns | 1 column (12), 2 columns (6-6), or 3 columns (4-4-4) |
+| Copyright | None, Year & site name, Year & custom text, or fully custom text |
+| Copyright Text | Custom copyright text (shown for relevant options) |
 
 ### Features
 
-- **Google Analytics** — Enter a GA4 measurement ID (e.g., `G-XXXXXXXXXX`)
-- **ScrollReveal** — Load the ScrollReveal animation library for scroll-triggered effects
-- **Error page search** — Show a search form on 403/404 error pages
-- **User group data attribute** — Add a `data-user-group` attribute to the body for group-specific styling
+| Setting | Description |
+|---|---|
+| Google Analytics | Enter a GA4 measurement ID (e.g. `G-TAGID12345`) |
+| Scroll Reveal | Enable scroll-triggered reveal animations via ScrollReveal.js |
+| Error Page Search | Show a search box on 403/404 error pages |
 
-### Social Media / Metadata
+### Social Metadata
 
-- **OpenGraph and Twitter/X title** — Add social sharing title meta tags
-- **OpenGraph and Twitter/X description** — Add social sharing description meta tags
-- **OpenGraph and Twitter/X URL** — Add canonical URL meta tags
-- **Google/Schema preview image** — 1080 x 1080px recommended
-- **Facebook/OpenGraph/LinkedIn preview image** — 1200 x 630px recommended
-- **Twitter/X preview image** — 1200 x 675px recommended
+| Setting | Description |
+|---|---|
+| Social Titles | Add Open Graph and Twitter Card title meta tags |
+| Social Descriptions | Add Open Graph and Twitter Card description meta tags |
+| Social URLs | Add canonical URL meta tags |
+| Google/Schema Image | Preview image for Google (recommended: 1200x630px) |
+| Facebook/OpenGraph Image | Preview image for Facebook (recommended: 1200x630px) |
+| Twitter/X Image | Preview image for Twitter/X (recommended: 1200x600px) |
 
-### Custom Code Injection
+### Custom Code
 
-Insert arbitrary code at four hook points in the page:
+Four injection points for adding custom HTML, CSS, or JavaScript:
 
-- After opening `<head>` tag
-- Before closing `</head>` tag
-- After opening `<body>` tag
-- Before closing `</body>` tag
-
-### Menu Assignment
-
-Standard Joomla menu assignment for applying the template to specific pages.
+| Setting | Location |
+|---|---|
+| Code After `<head>` | Inserted immediately after the opening `<head>` tag |
+| Code Before `</head>` | Inserted immediately before the closing `</head>` tag |
+| Code After `<body>` | Inserted immediately after the opening `<body>` tag |
+| Code Before `</body>` | Inserted immediately before the closing `</body>` tag |
 
 ## Mobile Menu
 
-The `mobilemenu` position renders an offcanvas slide-in panel from the left side of the screen. A hamburger icon button appears in the header at the small Bootstrap breakpoint (< 576px). Multiple menu modules can be assigned to this position and they stack vertically inside a single offcanvas panel.
+The mobile menu uses a Bootstrap off-canvas panel that slides in from the left. It appears below the `sm` breakpoint (576px), replacing the horizontal navigation. All modules assigned to the `mobilemenu` position are rendered inside a single shared off-canvas panel.
 
-## Component-Only View
-
-A `component.php` file provides a stripped-down rendering of just the component output along with Joomla's core styles and any configured CSS/JS. No header, footer, or module positions are rendered. Useful for modal content, print views, and embedded pages.
-
-## Responsive Design
-
-The template uses Bootstrap 5 breakpoints for responsive behavior across all device sizes. The horizontal navigation menu is hidden below 576px and replaced with the mobile menu. Module positions and columns collapse gracefully at narrower viewports.
+The hamburger toggle button appears in the header area on small screens.
 
 ## CSS Architecture
 
-Atomic's CSS is split into two layers:
+Atomic's CSS is split into two files:
 
-- **`atomic.css`** — Core layout rules, Joomla/Bootstrap compatibility fixes, dropdown hover behavior, and responsive breakpoints. Always loaded unless explicitly disabled.
-- **`atomicstyles.css`** — Decorative styles including glassmorphism, gradient accents, theme-aware navigation, and typography. Optional; controlled by the "Load Atomic Styles" setting.
+| File | Purpose |
+|---|---|
+| `atomic.css` | Core layout, Joomla/Bootstrap fixes, responsive breakpoints. Required for proper template function. |
+| `atomicstyles.css` | Decorative styles — glassmorphism effects, color schemes, visual enhancements. Optional. |
 
-Both files have minified versions (`atomic.min.css`, `atomicstyles.min.css`) that are loaded in production.
+Both have minified versions (`atomic.min.css`, `atomicstyles.min.css`). The template loads the minified versions by default.
+
+Custom user styles go in `template.css` (enabled via the Custom CSS File setting). This file is loaded last, making it easy to override any template styles.
 
 ## Theme Switcher
 
-When enabled, a light/dark/auto toggle icon appears in the header. The user's preference is saved to `localStorage` and applied via Bootstrap's `data-bs-theme` attribute. The "auto" option follows the operating system's preferred color scheme. The icon updates dynamically to reflect the current mode.
+When Bootstrap Themes is enabled, a dropdown icon appears in the upper-right corner of the header. Users can switch between light, dark, and auto (system preference) themes. The selection is saved to `localStorage` and persists across page loads.
 
-## Favicons
+The default theme is set via the Bootstrap Theme setting. When set to "None (Default)", no `data-bs-theme` attribute is rendered on the `<html>` tag.
 
-A default favicon set is included in the template's `media/favicons/` directory covering Android, Apple, Microsoft, and standard browser icons. Users can replace these files with their own branding.
+## Bootswatch Themes
+
+Atomic supports loading [Bootswatch](https://bootswatch.com/) themes as the Bootstrap source. Available themes:
+
+**Light:** Cosmo, Flatly, Minty, Spacelab, Yeti
+
+**Dark:** Cyborg, Darkly, Slate, Superhero
 
 ## Update System
 
-The template integrates with Joomla's built-in update mechanism. Update definitions are hosted on GitHub in the `docs/` directory. A beta update channel is available through the template settings.
-
-## Sidebar Menu
-
-An optional Bootstrap offcanvas sidebar menu can be enabled in the template settings. It uses the `sidebar-menu` module position and provides a collapsible side panel with a toggle button.
+Atomic includes an integrated update system with two channels (stable and beta). See [UPDATER.md](UPDATER.md) for details on publishing updates.
 
 ## Sample Data Plugin
 
-The package includes a sample data plugin (`plg_sampledata_atomic`) that pre-populates the site with example content, menus, and module assignments to demonstrate the template's capabilities. Install the package and activate the sample data from **System → Sample Data** in the Joomla admin.
-
+The `plg_sampledata_atomic` plugin provides one-click sample content installation, creating demo articles, menus, and module assignments that showcase the template's features. Available from the Joomla Sample Data dashboard after installation.
 
 ## Module Positions
+
 <img width="963" height="742" alt="module-positions" src="https://github.com/user-attachments/assets/d1e7c905-26ea-49cb-81fb-c236991a0787" />
