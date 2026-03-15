@@ -54,7 +54,10 @@ These map to standard Cassiopeia positions so modules can be migrated without re
 | `bottom-a` | Maps to `belowbody` area |
 | `bottom-b` | Maps to `belowbody` area |
 
-Cassiopeia positions must be enabled via the **Use Cassiopeia Positions** setting in the Joomla Settings tab.
+Cassiopeia positions must be enabled via the **Use Cassiopeia Positions** setting in the Joomla Settings tab. To see the template structure and comparison, visit:
+
+https://kontent.github.io/Atomic/atomic-positions.html
+
 
 ## Module Chrome Styles
 
