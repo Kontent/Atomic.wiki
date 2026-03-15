@@ -1,3 +1,14 @@
+Steps:
+1. Build a zip from the package folder called "atomic.zip".
+2. Go to the Code section to draft a new release.
+3. Create a new tag (tag ment) with the name of the version.
+4. Add a title with the format "Atomic X.X.X".
+5. Add release notes.
+6. Upload the "atomic.zip" and submit.
+
+
+***
+
 ## How the Update System Works
 
 Atomic uses Joomla's built-in update system. Two XML files in the `docs/` folder are served via GitHub Pages at `https://kontent.github.io/Atomic/`:
