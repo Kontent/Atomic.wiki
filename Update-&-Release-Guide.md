@@ -42,6 +42,11 @@ This produces three files in the `ZIP/` folder:
 - `plg_sampledata_atomic_VERSION.zip` — standalone sample data plugin
 - `pkg_atomic_VERSION.zip` — combined package (installs both)
 
+A hash is created in the Terminal. Add this hash to the <sha256> in the XML update files (in docs):
+
+- update-beta.xml
+- update.xml
+
 ### 3. Update the stable update XML
 
 Edit `docs/update.xml`:
