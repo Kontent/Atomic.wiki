@@ -44,8 +44,8 @@ This produces three files in the `ZIP/` folder:
 
 A hash is created in the Terminal. Add this hash to the <sha256> in the XML update files (in docs):
 
-- update-beta.xml
-- update.xml
+- `update-beta.xml`
+- `update.xml`
 
 ### 3. Update the stable update XML
 
