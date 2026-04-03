@@ -42,20 +42,19 @@ This produces three files in the `ZIP/` folder:
 - `plg_sampledata_atomic_VERSION.zip` — standalone sample data plugin
 - `pkg_atomic_VERSION.zip` — combined package (installs both)
 
-A hash is created in the Terminal. Add this hash to the `<sha256>` in one or both of the XML update files (in /docs):
-
-- `update-beta.xml`
-- `update.xml`
+A hash is created in the Terminal for the next step.
 
 ### 3. Update the stable update XML
 
 Edit `docs/update.xml`:
 
 - Set `<version>` to the new version number
+- Add the hash to `<sha256>`
 - Update the `<downloadurl>` tag to point to the new GitHub Release:
 
 ```xml
 <version>X.Y.Z</version>
+<sha256>XXXXXXX</sha256>
 <downloadurl type="full" format="zip">https://github.com/Kontent/Atomic/releases/download/vX.Y.Z/atomic.zip</downloadurl>
 ```
 
@@ -78,6 +77,7 @@ Commit and push `docs/update.xml` and the updated XML manifests. GitHub Pages wi
 Follow the same steps as a stable release, but:
 
 - Edit `docs/update-beta.xml` instead of `docs/update.xml`
+- Update the `<tag>` to `beta`
 - Use a beta version number (e.g. `5.2.0-beta1`)
 - Mark the GitHub Release as a **pre-release**
 
