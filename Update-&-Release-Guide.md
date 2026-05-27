@@ -65,7 +65,7 @@ Edit `docs/update.xml`:
 3. Tag: `vX.Y.Z` (e.g. `v5.2.0`)
 4. Title: `Atomic vX.Y.Z`
 5. Describe the changes in the release notes
-6. Attach `pkg_atomic_VERSION.zip` renamed to `atomic.zip` (this is the file Joomla downloads)
+6. Attach `pkg_atomic_VERSION.zip` (this is the file Joomla downloads)
 7. Publish the release
 
 ### 5. Push changes
