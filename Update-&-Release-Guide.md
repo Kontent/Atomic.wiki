@@ -1,7 +1,7 @@
 Steps:
 1. Build a zip from the package folder called "atomic.zip".
 2. Go to the Code section to draft a new release.
-3. Create a new tag (tag ment) with the name of the version.
+3. Create a new tag with the name of the version.
 4. Add a title with the format "Atomic X.X.X".
 5. Add release notes.
 6. Upload the "atomic.zip" and submit.
@@ -65,7 +65,7 @@ Edit `docs/update.xml`:
 3. Tag: `vX.Y.Z` (e.g. `v5.2.0`)
 4. Title: `Atomic vX.Y.Z`
 5. Describe the changes in the release notes
-6. Attach `pkg_atomic_VERSION.zip` (this is the file Joomla downloads)
+6. Attach `pkg_atomic_VERSION.zip` and `tpl_atomic_VERSION.zip` (these are the files Joomla downloads)
 7. Publish the release
 
 ### 5. Push changes
