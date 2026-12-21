@@ -6,6 +6,7 @@
 4. Create a GitHub release: tag `vX.Y` (e.g. `v5.3`), title `Atomic vX.Y`, release notes, and attach `pkg_atomic_X.Y.Z.zip` and `tpl_atomic_X.Y.Z.zip`.
 5. Commit and push the manifests and `docs/`. GitHub Pages serves the new feed.
 6. Check the download URL and hash, then check for updates on a test site.
+7. After updating the test site, check that Atomic's CSS and JS files have version strings (see **Check that updated CSS and JS reach visitors**).
 
 Details for each step are below.
 
@@ -145,6 +146,25 @@ Users can also change the URL directly:
 2. Go to **System > Update Sites** and check that **Atomic Update Site** exists with the right URL.
 3. Go to **System > Update: Extensions** and click **Check for Updates**.
 4. The new version should be listed. Install it to confirm the download and hash check succeed.
+
+### Check that updated CSS and JS reach visitors
+
+Browsers and CDNs such as Cloudflare can keep CSS and JS files for weeks. If a file's URL stays the same after an update, visitors keep getting the old copy while the page HTML is new. In 5.4.0, `atomic.min.css` was linked without a version string, so on sites behind a cache the new menu markup was shown with the old stylesheet and the dropdown menus broke. 5.4.1 fixed this.
+
+After updating the test site, list the Atomic files the home page loads:
+
+```bash
+curl -s http://localhost/ | grep -oE '(href|src)="[^"]*(media/templates/site/atomic|templates/atomic)/[^"]*\.(css|js)[^"]*"'
+```
+
+Each URL must end with a version string, either `?v=` followed by a number or Joomla's media version (such as `?3e212d`). Run it before and after the update: the value must change. Check `index.php?tmpl=component` and an error page (any missing URL) as well, since `component.php` and `error.php` have their own `<head>`.
+
+The only file allowed without a version is `templates/atomic/css/template.css` when the **Cache busting** setting is off, because that file belongs to the site owner.
+
+When you add a stylesheet or script to the template, give it a version string:
+
+- Register it in `joomla.asset.json` or load it with the Web Asset Manager. Joomla adds its media version, which changes whenever an extension is installed or updated.
+- If it has to be a hand-written `<link>` or `<script>` tag, append `atomicMediaVersion('css/file.css')` (in `helper.php`) to the URL, as `index.php` does for `atomic.min.css`.
 
 ### Testing a feed before publishing it
 
